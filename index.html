@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TakeMyTrip | Book Flights</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">
+        <i class="fa-solid fa-plane"></i>
+        TakeMyTrip
+    </div>
+
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Flights</a></li>
+        <li><a href="#">Offers</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="overlay">
+
+    <h1>Explore the World</h1>
+
+    <p>
+        Find the best flights at the lowest prices.
+        Travel smarter with TakeMyTrip.
+    </p>
+
+    <div class="search-box">
+
+        <div class="input-group">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            <select id="destination">
+                <option>Select Destination</option>
+            </select>
+
+        </div>
+
+        <button onclick="searchFlights()">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            Search Flights
+        </button>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- Stats -->
+
+<section class="stats">
+
+<div class="stat">
+
+    <h2>150+</h2>
+    <p>Destinations</p>
+
+</div>
+
+<div class="stat">
+
+    <h2>70+</h2>
+    <p>Airlines</p>
+
+</div>
+
+<div class="stat">
+
+    <h2>1M+</h2>
+    <p>Happy Travelers</p>
+
+</div>
+
+</section>
+
+<!-- Flights -->
+
+<section class="results-section">
+
+<h2 class="title">
+
+Available Flights
+
+</h2>
+
+<div id="results" class="results-grid">
+
+</div>
+
+</section>
+
+<!-- Booking Modal -->
+
+<div class="modal" id="bookingModal">
+
+<div class="modal-content">
+
+<i class="fa-solid fa-circle-check success-icon"></i>
+
+<h2>Booking Successful!</h2>
+
+<p id="bookingMessage"></p>
+
+<button onclick="closeModal()">
+
+Close
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Footer -->
+
+<footer>
+
+<div>
+
+<h2>TakeMyTrip</h2>
+
+<p>
+
+Book Flights • Explore Destinations • Travel Safely
+
+</p>
+
+</div>
+
+<div class="socials">
+
+<i class="fab fa-facebook"></i>
+<i class="fab fa-instagram"></i>
+<i class="fab fa-twitter"></i>
+<i class="fab fa-linkedin"></i>
+
+</div>
+
+<p class="copyright">
+
+© 2026 TakeMyTrip. All Rights Reserved.
+
+</p>
+
+</footer>
+
+</body>
+
+<script src="app.js"></script>
+
+</html>
